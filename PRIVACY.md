@@ -17,7 +17,7 @@ under their own policies.
 |---|---|---|
 | Agent turns | The agent CLIs talk to their providers: Claude Code to Anthropic, Codex CLI to OpenAI, Antigravity CLI to Google (Gemini API) | When an agent works, under your own account or API key |
 | Limits of a subscription | The same CLIs (`/usage`, `codex app-server`) | After turns and every few minutes while the app runs |
-| App updates | `github.com` (Releases of this repository) | While Settings are open, at most hourly; **can be turned off** (Settings → Application → Privacy) |
+| App updates | `github.com` (Releases of this repository) | At most hourly while the macOS app is open. **Can be turned off** in Settings → Application → Privacy |
 | CLI versions | `registry.npmjs.org` — the newest Claude Code and Codex | A few times a day; **can be turned off** (same place) |
 | Integrations you connect | Google (`accounts.google.com`, `oauth2.googleapis.com`, `gmail.googleapis.com`, `www.googleapis.com`), Slack (`slack.com`), Linear (`api.linear.app`, `mcp.linear.app`), GitHub (`api.github.com`), Rollbar (`api.rollbar.com`), Figma and Atlassian MCP servers, MCP servers you add | Only after you connect them, read-only, when an agent or a page reads them |
 | Google sign-in for integrations | Your own OAuth client (client ID and secret you create in Google Cloud) | When you connect a Google account; there is no built-in client |
