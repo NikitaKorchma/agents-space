@@ -16,6 +16,7 @@ under their own policies.
 | What | Where | When |
 |---|---|---|
 | Agent turns | The agent CLIs talk to their providers: Claude Code to Anthropic, Codex CLI to OpenAI, Antigravity CLI to Google (Gemini API) | When an agent works, under your own account or API key |
+| Call mode | The selected Claude or Codex subscription | Start sends project context for the brief. Answer requests send recent speech or the selected question and the preceding excerpt, along with the brief or project context while it is being built. «More detail» sends the same excerpt and relevant project material. Audio stays on the Mac. |
 | Limits of a subscription | The same CLIs (`/usage`, `codex app-server`) | After turns and every few minutes while the app runs |
 | App updates | `github.com` (Releases of this repository) | At most hourly while the macOS app is open. **Can be turned off** in Settings → Application → Privacy |
 | CLI versions | `registry.npmjs.org` — the newest Claude Code and Codex | A few times a day; **can be turned off** (same place) |
@@ -27,6 +28,15 @@ under their own policies.
 
 Nothing is sent before you act: a link (for example «PRIVACY.md» in Settings → Application)
 opens in your browser only when you click it.
+
+Calls saves the transcript, brief and suggestions in the local database when capture ends.
+Paired devices can manage this history. Database backups include it, and the side chat
+retention setting applies. Incognito and transcript-only calls are never saved.
+«Save to chat» copies one answer into regular chat history. «Continue in side chat» links
+the chat to a saved call. For follow-up questions, the approved subscription receives the
+transcript and brief privately and returns relevant notes to the chat. A different
+subscription needs your permission first. Deleting the call removes the link. Chat messages
+and earlier backups remain subject to their own retention periods.
 
 ## API keys and tokens
 
