@@ -33,10 +33,11 @@ Calls saves the transcript, brief and suggestions in the local database when cap
 Paired devices can manage this history. Database backups include it, and the side chat
 retention setting applies. Incognito and transcript-only calls are never saved.
 «Save to chat» copies one answer into regular chat history. «Continue in side chat» links
-the chat to a saved call. For follow-up questions, the approved subscription receives the
-transcript and brief privately and returns relevant notes to the chat. A different
-subscription needs your permission first. Deleting the call removes the link. Chat messages
-and earlier backups remain subject to their own retention periods.
+the chat to a saved call. For follow-up questions, the original subscription receives the
+transcript and brief privately and returns relevant notes to the chat. «Copy call» copies
+only a link. Sending it as an attachment lets the original subscription read the full
+transcript in pages. Other subscriptions cannot use either link. Deleting the call removes
+the links. Chat messages and earlier backups remain subject to their own retention periods.
 
 ## API keys and tokens
 
